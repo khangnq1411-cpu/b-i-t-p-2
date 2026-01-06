@@ -1,0 +1,35 @@
+import java.util.Scanner;
+
+public class ttsv {
+    public static void main(String[] args) {
+        Scanner keyboard = new Scanner(System.in);
+
+        System.out.print("Enter full name: ");
+        String hovaten = keyboard.nextLine();
+
+        System.out.print("Enter student id: ");
+        int studentId = keyboard.nextInt();
+        keyboard.nextLine(); // xóa bộ nhớ đệm
+
+        System.out.print("Enter hometown: ");
+        String hometown = keyboard.nextLine();
+
+        System.out.print("Enter GPA: ");
+        float gpa = keyboard.nextFloat();
+        keyboard.nextLine(); // xóa bộ nhớ đệm
+
+        System.out.print("Enter major: ");
+        String major = keyboard.nextLine();
+
+        System.out.print("Scholarship (true/false): ");
+        boolean scholarship = keyboard.nextBoolean();
+
+        System.out.println("\n--- Student Information ---");
+        System.out.println("Full name: " + hovaten);
+        System.out.println("Student ID: " + studentId);
+        System.out.println("Hometown: " + hometown);
+        System.out.println("GPA: " + gpa);
+        System.out.println("Major: " + major);
+        System.out.println("Scholarship: " + scholarship);
+    }
+}
